@@ -1,4 +1,3 @@
-![](C:\Users\Nikhita_Sharma\Desktop\RT\screen_shots_lab_4)  
 **Wikipage for Lab 4 Task**   
 In this tutorial we implemented face detection technique by OpenImaj and SIFT features related to our project.   
 
