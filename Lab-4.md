@@ -1,0 +1,2 @@
+Wikipage for Lab 4 Task  
+Video Processing and Implementing SIFT on use-case related to a classroom attendance scenario. Adding a bounding box for each detected face and counting the number of faces detected in a frame. Also, to recognize individual faces of students using SIFT matcher by building a model.
