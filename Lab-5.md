@@ -14,7 +14,9 @@ The feature vectors from individual student images are used for testing the mode
 
 **Screenshots link:** 
 https://github.com/nikhitasharma/RTBigDataAnalytics_Project/issues/3  
-
+**Panopto Video Link**:  
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=28e6614e-2623-4eea-b525-c30158099bf0
+  
 **Results:**   
 **Accuracy:** 0.50 (50 %)
 
