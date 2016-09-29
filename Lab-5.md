@@ -5,8 +5,17 @@ Implementing classification model (Decision Tree) by building on SparkMLLib and 
 **Training the Model:**  
 **Testing the Model:**  
 
-**Results:**  
-F-measure:  
-Precision:  
-Recall:  
-Confusion Matrix:  
+**Results:** 
+**Confusion Matrix:  **	
+              True	False
+Positive	1	0
+Negative	0	1
+
+**Precision:**  tp / (tp + fp) = 1
+**Recall: ** tp / (tp + fn)  = 1 
+**F-measure:**
+(Precision * Recall) / (Precision + Recall) 
+= (1*1)/ (1+1)
+= 0.5
+
+  
