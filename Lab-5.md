@@ -6,10 +6,11 @@ Extracting features from individual student images to use them for testing the m
 Extracting features from classroom video to use them for training the model.  
 
 **Training the Model:**  
-We used decision tree for classification algorithm and feature vectors from the video are given as input for training the model.  
+We used decision tree algorithm as classification algorithm for model creation.  
+Feature vectors from the classroom video are given as input for training the model.  
 
 **Testing the Model:**  
-The feature vectors from images are used for testing the model. 
+The feature vectors from individual student images are used for testing the model. The better the accuracy percentage, the best the model performs. This step was done to accurately estimate the efficiency of the classification model. 
 
 **Results:**   
 **Accuracy:** 0.50 (50 %)
