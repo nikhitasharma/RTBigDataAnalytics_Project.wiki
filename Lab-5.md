@@ -29,7 +29,7 @@ The feature vectors from images are used for testing the model.
 **Precision:**  tp / (tp + fp) = 1
 
 
-**Recall: ** tp / (tp + fn)  = 1 
+**Recall:**  tp / (tp + fn)  = 1 
 
 
 **F-measure:**
