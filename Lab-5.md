@@ -9,13 +9,15 @@ Implementing classification model (Decision Tree) by building on SparkMLLib and 
 **Confusion Matrix:  **	
 
 
-           True	False
 
 
-Positive 	1	0
+
+ 	1	    0
 
 
-Negative	0	1
+	0	    1
+
+> True Positive = 1; False Positive = 0; True Negative = 0; False Negative = 1
 
 **Precision:**  tp / (tp + fp) = 1
 
