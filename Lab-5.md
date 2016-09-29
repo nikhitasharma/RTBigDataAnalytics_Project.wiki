@@ -12,10 +12,10 @@ Implementing classification model (Decision Tree) by building on SparkMLLib and 
               True	False
 
 
-Positive \t	1	0
+Positive 	1	0
 
 
-Negative \t	0	1
+Negative	0	1
 
 **Precision:**  tp / (tp + fp) = 1
 
