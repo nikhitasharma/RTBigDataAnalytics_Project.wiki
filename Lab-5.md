@@ -11,7 +11,7 @@ We used decision tree for classification algorithm and feature vectors from the 
 **Testing the Model:**  
 The feature vectors from images are used for testing the model. 
 
-**Results:** 
+**Results:**   
 **Accuracy:** 0.50 (50 %)
 
 
