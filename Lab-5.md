@@ -12,6 +12,9 @@ Feature vectors from the classroom video are given as input for training the mod
 **Testing the Model:**  
 The feature vectors from individual student images are used for testing the model. The better the accuracy percentage, the best the model performs. This step was done to accurately estimate the efficiency of the classification model. 
 
+**Screenshots link:** 
+https://github.com/nikhitasharma/RTBigDataAnalytics_Project/issues/3  
+
 **Results:**   
 **Accuracy:** 0.50 (50 %)
 
