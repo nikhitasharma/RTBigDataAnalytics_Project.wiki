@@ -13,7 +13,7 @@ The feature vectors from images are used for testing the model.
 
 **Results:** 
 
-**Confusion Matrix:  **	
+**Confusion Matrix:**  	
 
 
 
