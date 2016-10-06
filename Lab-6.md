@@ -10,11 +10,11 @@ Both the formats of the data are sent to the consumer from the producer using ka
 
 At storm we are performing the key features and frames extraction. 
 
-The bolt performs the key features extraction on the image data received from the spout.
+* The bolt performs the key features extraction on the image data received from the spout.
 
-The generated key features from the image data is used as a training data set. 
+* The generated key features from the image data is used as a training data set. 
 
-The video data is used as test data, based on the key features generated from the images the bolt performs SIFT-Key features matching to the frames produced from the video data.
+* The video data is used as test data, based on the key features generated from the images the bolt performs SIFT-Key features matching to the frames produced from the video data.
 
 **Screen Shots Link:**
 
