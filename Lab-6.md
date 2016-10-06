@@ -22,4 +22,6 @@ https://github.com/nikhitasharma/RTBigDataAnalytics_Project/issues/4
 
 **Video Link:**
 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2133e096-ecd6-4628-b2ee-6c43da8fb071
+
 
