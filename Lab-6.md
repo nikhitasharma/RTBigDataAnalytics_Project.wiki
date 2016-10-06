@@ -6,8 +6,8 @@ Approach:
 We implemented the application on both image and video data 
 Both formats of the data are sent to the consumer from the producer. At storm we are performing the features and key frames extraction. 
 
-The bolt performs the key features extraction and key frame generation on the image and video data received from the spout.
-The generated key features from the image data is used as training data set based on 
- in or
-file is used as for the training purpose 
-Based on the 
+The bolt performs the key features extraction and frames generation on the image and video data received from the spout.
+The generated key features from the image data is used as a training data set. 
+The video data is used as test data, based on the key features generated from the images the bolt performs SIFT-Key features matching to the frames produced from the data.
+
+
