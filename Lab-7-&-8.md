@@ -3,6 +3,7 @@ Task:
 **Client to Kafka:** 
  
 We passing the data from the client to kafka producer using REST API, the sent data is stored in the MongoDB in the JSON format. 
+
 Under this task we tried to accomplish to pass the number of student count from Client of Kafka using RestAPI
 
 **Kafka to Storm:**
