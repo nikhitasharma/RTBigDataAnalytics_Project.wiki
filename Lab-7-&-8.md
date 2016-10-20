@@ -4,6 +4,10 @@ Task:
  
 We passing the data from the client to kafka producer using REST API, the sent data is stored in the MongoDB in the JSON format. 
 
+Screenshots Links:
+
+https://github.com/nikhitasharma/RTBigDataAnalytics_Project/issues/5
+
 
 **Kafka to Storm:**
 
