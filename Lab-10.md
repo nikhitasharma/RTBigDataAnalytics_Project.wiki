@@ -29,7 +29,9 @@ For the given input data the video features are extracted from the given input d
 **Audio/Video Classification:**
 In the testing phase the new features that are to be classified are sent to the kafka consumer from kafka producer through REST API call.
 
-The consumer parses the new features to be classified through the decision model generated in the training phase to determine the class to which the feature belongs. 
+The kafka consumer parses the new audio/video features to be classified through the two different audio/video decision models generated respectively in the training phase to determine the class to which the feature belongs. 
+
+The results are annotated on the given video.
 
 
  
